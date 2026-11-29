@@ -9,6 +9,6 @@
   },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["GoogleTasksMCP"] }],
   // Create with: npx wrangler kv namespace create OAUTH_KV  — then paste the id below.
-  "kv_namespaces": [{ "binding": "OAUTH_KV", "id": "REPLACE_WITH_YOUR_KV_ID" }],
+  "kv_namespaces": [{ "binding": "OAUTH_KV", "id": "fc0ba7994f8b46e3bba5d0091f15b002" }],
   "observability": { "enabled": true }
 }
